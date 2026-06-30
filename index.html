@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be Mine Forever?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="light">
+    <div class="loader" id="loader">
+      <div class="rose-bloom" aria-hidden="true">
+        <div class="petal bloom-1"></div>
+        <div class="petal bloom-2"></div>
+        <div class="petal bloom-3"></div>
+        <div class="petal bloom-4"></div>
+        <div class="rose-core"></div>
+      </div>
+      <p>Blooming love...</p>
+    </div>
+
+    <div class="topbar">
+      <button class="control-btn" id="toggleTheme" aria-label="Toggle theme">🌙</button>
+      <button class="control-btn" id="playPause" aria-label="Play romantic music">▶️</button>
+      <div class="timer-block">
+        <span>Together for</span>
+        <strong id="countdown">0d 0h 0m 0s</strong>
+      </div>
+      <div class="date-editor">
+        <input type="date" id="anniversary" aria-label="Set anniversary date" />
+        <button id="setDate">Set Date</button>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-visuals" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">To the Most Beautiful Person ❤️</p>
+          <h1>Every moment with you is my favorite memory.</h1>
+          <button class="main-btn glow" id="openLetter">Open My Heart</button>
+        </div>
+      </section>
+
+      <section class="letter section" id="letter">
+        <h2 class="section-title">A Love Letter</h2>
+        <div class="envelope">
+          <div class="flap"></div>
+          <div class="letter-card fade-item">
+            <h3>My Dearest,</h3>
+            <p>When I think of the warmth in your smile, the way your laughter ripples through my heart, I feel so grateful.</p>
+            <p>You make ordinary moments glow brighter, you inspire me to be kinder, braver, and more present.</p>
+            <p>Thank you for every whispered dream, every gentle touch, and every adventure we have yet to discover.</p>
+            <p>With all my love, forever and always.</p>
+            <p class="signature">— Yours Truly</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bouquets section" id="bouquets">
+        <h2 class="section-title">Flower Bouquet</h2>
+        <div class="flower-grid">
+          <article class="flower-card fade-item">
+            <div class="flower-swatch rose"></div>
+            <h3>Red Roses</h3>
+            <p>Classic romance wrapped in velvet petals.</p>
+          </article>
+          <article class="flower-card fade-item">
+            <div class="flower-swatch tulip"></div>
+            <h3>Tulips</h3>
+            <p>Bright comfort and cheerful elegance.</p>
+          </article>
+          <article class="flower-card fade-item">
+            <div class="flower-swatch lily"></div>
+            <h3>Lilies</h3>
+            <p>Pure grace shining with gentle charm.</p>
+          </article>
+          <article class="flower-card fade-item">
+            <div class="flower-swatch sunflower"></div>
+            <h3>Sunflowers</h3>
+            <p>Warmth and joy that follows your smile.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="flower-quotes section" id="flower-quotes">
+        <h2 class="section-title">Flower Love Quotes</h2>
+        <div class="quote-grid">
+          <article class="quote-card fade-item">
+            <p>“Like flowers in the sun, our love blooms brighter every day.”</p>
+          </article>
+          <article class="quote-card fade-item">
+            <p>“You are the rose in my heart and the sunshine in my soul.”</p>
+          </article>
+          <article class="quote-card fade-item">
+            <p>“Together we grow, tender and true, in gardens made for two.”</p>
+          </article>
+          <article class="quote-card fade-item">
+            <p>“Every petal whispers your name, every bloom sings our story.”</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <h2 class="section-title">Memory Gallery</h2>
+        <div class="gallery-grid">
+          <div class="gallery-card fade-item">A cozy evening</div>
+          <div class="gallery-card fade-item">Blossoming dreams</div>
+          <div class="gallery-card fade-item">Golden sunsets</div>
+          <div class="gallery-card fade-item">Sweet laughter</div>
+          <div class="gallery-card fade-item">Starlit walks</div>
+          <div class="gallery-card fade-item">Tender hugs</div>
+        </div>
+      </section>
+
+      <section class="reasons section" id="reasons">
+        <h2 class="section-title">Reasons I Love You</h2>
+        <div class="reason-grid">
+          <article class="reason-card fade-item"><span>01</span><p>You make ordinary moments unforgettable.</p></article>
+          <article class="reason-card fade-item"><span>02</span><p>Your kindness inspires everyone around you.</p></article>
+          <article class="reason-card fade-item"><span>03</span><p>Your smile feels like home to my heart.</p></article>
+          <article class="reason-card fade-item"><span>04</span><p>Every day with you feels like a celebration.</p></article>
+        </div>
+      </section>
+
+      <section class="quote section" id="quote">
+        <h2 class="section-title">Romantic Quote</h2>
+        <div class="typewriter">
+          <span id="quoteText"></span><span class="typing-cursor">|</span>
+        </div>
+      </section>
+
+      <section class="proposal section" id="proposal">
+        <h2 class="proposal-heading">Will You Be Mine Forever? ❤️</h2>
+        <div class="proposal-actions">
+          <button class="proposal-btn yes" id="yesBtn">Yes 💖</button>
+          <button class="proposal-btn maybe" id="maybeBtn">Maybe 🤍</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>Made with ❤️ Just for You.</footer>
+
+    <div class="popup hidden" id="popup" role="dialog" aria-modal="true">
+      <div class="popup-card">
+        <h3>You made me the happiest person! ❤️</h3>
+        <p>I cherish you more than words can say.</p>
+        <button id="closePopup">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
